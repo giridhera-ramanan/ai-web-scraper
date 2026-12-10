@@ -49,13 +49,13 @@ The `.env` file goes **inside the `server/` folder**, i.e. `server/.env`.
 macOS / Linux:
 
 ```bash
-cp server/.env.example server/.env
+cp server/.env server/.env
 ```
 
 Windows (PowerShell):
 
 ```powershell
-copy server\.env.example server\.env
+copy server\.env server\.env
 ```
 
 Open `server/.env` and set your key:
@@ -143,7 +143,7 @@ Deployed on Vercel: https://ai-web-scraper-eta.vercel.app
 
 | Problem                                   | Fix                                                                      |
 | ----------------------------------------- | ------------------------------------------------------------------------ |
-| `server/.env.example` not found           | Create `server/.env` manually with `GROQ_API_KEY=...`                    |
+| `server/.env` not found                   | Create `server/.env` manually with `GROQ_API_KEY=...`                    |
 | "AI service" / 502 error                  | Check that `GROQ_API_KEY` is set correctly and has not expired           |
 | Works locally, fails after deploy         | Add `GROQ_API_KEY` in the hosting dashboard, then redeploy               |
 | "No readable text" on some sites          | The page renders with JavaScript; only plain HTML pages are supported    |
