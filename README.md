@@ -180,8 +180,7 @@ This repo also includes a `render.yaml`, so the whole app deploys as one web ser
 │   ├── index.js       # routes, rate limiting, static hosting
 │   ├── scrape.js      # fetch + extract text (with SSRF guard)
 │   ├── summarize.js   # Groq API call
-│   └── .env.example   # copy to server/.env
-├── render.yaml
+│   └── .env           # copy to server/.env
 ├── vercel.json
 └── package.json
 ```
