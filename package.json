@@ -1,0 +1,14 @@
+{
+  "name": "ai-web-summarizer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Paste a URL, scrape the page, get an AI summary (Groq free tier).",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "build": "npm run install:all && npm --prefix client run build",
+    "start": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
