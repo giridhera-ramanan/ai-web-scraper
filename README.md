@@ -2,7 +2,7 @@
 
 Paste a webpage URL, click **Summarize**, and get a short AI-generated summary.
 
-**Live demo:** <https://YOUR-APP.vercel.app>
+**Live demo:** <https://ai-web-scraper-eta.vercel.app/>
 **GitHub:** <https://github.com/giridhera-ramanan/ai-web-scraper>
 
 - **Frontend:** React + Vite (`client/`)
@@ -135,28 +135,9 @@ Errors return `{ "error": "message" }` with an appropriate status (`400` bad URL
 - `/api/summarize` is rate limited to 10 requests per minute per IP.
 - Only server-rendered HTML is scraped; pages that require JavaScript to render won't have readable text.
 
-## Deploy on Vercel (free)
-
-The repo includes `vercel.json` and `api/index.js`, so the React app and the Express API deploy together as one Vercel project.
-
-1. Push this repo to GitHub.
-2. Go to <https://vercel.com/new> and import the repository.
-3. Leave **Root Directory** as `./` (the settings come from `vercel.json`).
-4. Under **Environment Variables**, add `GROQ_API_KEY` with your Groq key.
-5. Click **Deploy**. Your live URL will look like `https://ai-web-scraper.vercel.app`.
-
-If you change an environment variable later, redeploy so it takes effect.
-
-## Deploy on Render (alternative)
-
-This repo also includes a `render.yaml`, so the whole app deploys as one web service.
-
-1. In Render: **New → Blueprint** (or **New → Web Service**) and select the repo.
-   - Manual setup: Build command `npm run build`, Start command `npm start`.
-2. Add the environment variable `GROQ_API_KEY`.
-3. Deploy.
-
-> On Render's free plan the service sleeps after inactivity, so the first request can take ~30–60 seconds.
+## Deployment
+Deployed on Vercel: https://ai-web-scraper-eta.vercel.app
+`GROQ_API_KEY` is set as an environment variable in the Vercel project settings.
 
 ## Troubleshooting
 
